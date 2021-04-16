@@ -6,61 +6,61 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
 #### Buttons to be switched (Summernote)
 
-   - [ ] style
+   - [x] style
 
    - [ ] font name
 
    - [ ] font settings
 
-   - [ ] font size
+   - [x] font size
 
-   - [ ] font size unit
+   - [x] font size unit
 
-   - [ ] bold
+   - [x] bold
 
-   - [ ] italic
+   - [x] italic
 
-   - [ ] underline
+   - [x] underline
 
-   - [ ] clear style
+   - [x] clear style
 
-   - [ ] strikethrough
+   - [x] strikethrough
 
-   - [ ] superscript
+   - [x] superscript
 
-   - [ ] subscript
+   - [x] subscript
 
-   - [ ] color
+   - [ ] ~~color~~ *Will not switch*
 
-   - [ ] foreground color
+   - [x] foreground color
 
-   - [ ] background color
+   - [x] background color
 
-   - [ ] unordered list
+   - [x] unordered list
 
-   - [ ] ordered list
+   - [x] ordered list
 
-   - [ ] paragraph
+   - [x] paragraph
 
-   - [ ] line height
+   - [x] line height
 
-   - [ ] insert link
+   - [x] insert link
 
-   - [ ] insert picture
+   - [x] insert picture
 
-   - [ ] insert video
+   - [x] insert video
 
-   - [ ] insert table
+   - [x] insert table
 
-   - [ ] hr
+   - [x] hr
 
-   - [ ] codeview
+   - [x] codeview
 
-   - [ ] undo
+   - [x] undo
 
-   - [ ] redo
+   - [x] redo
 
-   - [ ] help
+   - [x] help
 
 #### Buttons to be switched (Summernote Plugins)
 
@@ -76,10 +76,10 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
    - [ ] file
 
-   - [ ] list styles
+   - [x] list styles
 
 
-2. Improve height detection for the editor. This will be much easier because the webview based controls will be hidden.
+2. Improve height detection for the editor. This will be much easier because the webview based controls will be hidden. **DONE**
 
 3. Remove copy and paste toolbar
 
