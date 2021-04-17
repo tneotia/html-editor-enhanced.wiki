@@ -99,7 +99,11 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
    - [ ] add support for changing the toolbar location (above or below the editor)
 
-   - [ ] add support for changing the toolbar display style (scrollable one-line list or static multi-line grid)
+   - [ ] add support for changing the toolbar display style (scrollable one-line list or static multi-line grid)\
+
+   - [ ] add support for setting MIME types on image/file insertion
+
+   - [ ] add interceptors for link, picture, video dialogs
 
 5. Update docs to reflect new changes
 
