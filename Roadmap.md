@@ -81,29 +81,31 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
 2. Improve height detection for the editor. This will be much easier because the webview based controls will be hidden. **DONE**
 
-3. Remove copy and paste toolbar
+3. Remove copy and paste toolbar **DONE**
 
-   - [ ] potentially add these buttons into the toolbar?
+   - [x] potentially add these buttons into the toolbar?
 
 4. Add support for much more granular styling/control over the toolbar
 
-   - [ ] `ToolbarOptions` class
+   - [x] `ToolbarOptions` class
    
-   - [ ] `EditorOptions` class
+   - [x] `EditorOptions` class
 
-   - [ ] `MiscOptions` class
+   - [x] `MiscOptions` class
 
-   - [ ] add support for custom toolbar buttons
+   - [x] add support for custom toolbar buttons
 
    - [ ] add support for adjusting what certain toolbar buttons do `onTap`, e.g. help, link, picture, video, and table dialogs
 
-   - [ ] add support for changing the toolbar location (above or below the editor)
+   - [x] add support for changing the toolbar location (above or below the editor)
 
-   - [ ] add support for changing the toolbar display style (scrollable one-line list or static multi-line grid)\
+   - [x] add support for changing the toolbar display style (scrollable one-line list or static multi-line grid)\
 
    - [ ] add support for setting MIME types on image/file insertion
 
    - [ ] add interceptors for link, picture, video dialogs
+
+   - [ ] add support for toolbar styling
 
 5. Update docs to reflect new changes
 
