@@ -2,7 +2,7 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
 1. Switch all controls to native controls, rather than using the webview
 
-   - ~~This may require removing the Summernote editor and instead creating a custom `contentEditable`. If this is the case, all plugins will be removed and they will not be migrated.~~ At the moment this does not appear to be necessary, however plugins will likely be removed. I will try to support as many as possible natively.
+   - ~~This may require removing the Summernote editor and instead creating a custom `contentEditable`. If this is the case, all plugins will be removed and they will not be migrated.~~ At the moment this does not appear to be necessary. ~~however plugins will likely be removed. I will try to support as many as possible natively.~~ Most plugins are now supported natively.
 
 #### Buttons to be switched (Summernote) **DONE**
 
@@ -60,19 +60,19 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
    - [x] help
 
-#### Buttons to be switched (Summernote Plugins)
+#### Buttons to be switched (Summernote Plugins) **DONE**
 
-   - [ ] emoji
+   - [ ] ~~emoji~~ *Will not switch*
 
-   - [ ] case converter
+   - [x] case converter
 
-   - [ ] ltr
+   - [x] ltr
 
-   - [ ] rtl
+   - [x] rtl
 
-   - [ ] code
+   - [ ] ~~code~~ *Did not add separate button as its purpose was fulfilled with the styles dropdown*
 
-   - [ ] file
+   - [x] file
 
    - [x] list styles
 
