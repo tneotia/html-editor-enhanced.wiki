@@ -4,13 +4,11 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
    - ~~This may require removing the Summernote editor and instead creating a custom `contentEditable`. If this is the case, all plugins will be removed and they will not be migrated.~~ At the moment this does not appear to be necessary, however plugins will likely be removed. I will try to support as many as possible natively.
 
-#### Buttons to be switched (Summernote)
+#### Buttons to be switched (Summernote) **DONE**
 
    - [x] style
 
-   - [ ] font name
-
-   - [ ] font settings
+   - [x] font name
 
    - [x] font size
 
