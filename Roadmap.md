@@ -107,6 +107,6 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
    - [x] add support for customizing custom toolbar button insertion
 
-5. Update docs to reflect new changes
+5. Update docs to reflect new changes **DONE**
 
 6. Create migration guide
