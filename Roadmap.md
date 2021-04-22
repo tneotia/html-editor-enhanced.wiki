@@ -1,5 +1,12 @@
 Here's the current roadmap for a v2.0.0 release of the package:
 
+***
+
+### Released on 4/22/2021!
+
+***
+
+
 1. Switch all controls to native controls, rather than using the webview
 
    - ~~This may require removing the Summernote editor and instead creating a custom `contentEditable`. If this is the case, all plugins will be removed and they will not be migrated.~~ At the moment this does not appear to be necessary. ~~however plugins will likely be removed. I will try to support as many as possible natively.~~ Most plugins are now supported natively.
@@ -109,4 +116,4 @@ Here's the current roadmap for a v2.0.0 release of the package:
 
 5. Update docs to reflect new changes **DONE**
 
-6. Create migration guide
+6. Create migration guide **DONE**
